@@ -1,0 +1,20 @@
+{
+  "scale_type": "serial",
+  "serial": {
+    "port_name": "COM3",
+    "baud_rate": 9600,
+    "data_bits": 8,
+    "stop_bits": 1,
+    "parity": "none",
+    "timeout_seconds": 5
+  },
+  "tcp": {
+    "address": "192.168.1.100",
+    "port": 4000,
+    "timeout_seconds": 5
+  },
+  "database": {
+    "path": "weight_readings.db"
+  },
+  "read_interval_seconds": 1
+}
